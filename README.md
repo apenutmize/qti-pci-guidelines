@@ -11,7 +11,7 @@ Before generating or changing a PCI, read and follow PCI-GENERATION.md.
 ## What's covered
 
 - Design questions before building: is a PCI needed, target platform and QTI version, interaction or tool, response type, scoring, process data
-- Build rules: the PCI contract, self-contained packaging, accessibility, transparent scoring
+- Build rules: the PCI contract, self-contained packaging, accessibility, transparent scoring, configuration in authoring tools
 - Dependencies, licensing and SBOMs
 - LLM generation practices and typical failure modes
 - Testing across players and platforms
@@ -19,7 +19,7 @@ Before generating or changing a PCI, read and follow PCI-GENERATION.md.
 
 ## Status
 
-Draft, version 0.1.0. Feedback and contributions are welcome through issues and pull requests.
+Draft, version 0.2.0. Feedback and contributions are welcome through issues and pull requests.
 
 ## License
 
