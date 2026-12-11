@@ -19,7 +19,7 @@ Before generating or changing a PCI, read and follow PCI-GENERATION.md.
 
 ## Status
 
-Draft, version 0.2.0. Feedback and contributions are welcome through issues and pull requests.
+Draft, version 0.2.1. Feedback and contributions are welcome through issues and pull requests.
 
 ## License
 
